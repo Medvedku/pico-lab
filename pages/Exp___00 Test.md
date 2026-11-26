@@ -1,0 +1,40 @@
+tags:: #pico, #experiment, #microPython
+
+- ## Purpose
+	- Simplest possible code. Shows how to use the MicroPico extension: open file, run it, watch console (REPL) output.
+	- No wiring needed. Uses the onboard LED.
+	- Note: `Pin("LED", ...)` and `Pin(25, ...)` are the same thing. `"LED"` works across Pico, Pico 2, Pico W, and Pico 2 W.
+	- Code lives only in the `.py` files below. This page does not copy it, so it cannot go out of sync.
+- ## 00a Turn On
+	- File: `experiments/00_test/00a_turn_on.py` — open this file in Codium and run it.
+	- Turns the onboard LED on, it stays on.
+	- Expected console output:
+		- `00a: starting`
+		- `00a: setting up onboard LED as output...`
+		- `00a: LED is ready, current value: 0`
+		- `00a: turning LED ON...`
+		- `00a: LED value now: 1 (1 = on)`
+		- `00a: done, LED stays on`
+- ## 00b Blink
+	- File: `experiments/00_test/00b_blink.py` — open this file in Codium and run it.
+	- Blinks the onboard LED every `blink_interval` seconds (1.0 by default), forever. Stop with Ctrl+C in the console. Change `blink_interval` in the file to blink faster or slower.
+	- Expected console output (repeats):
+		- `00b: blink 1 - LED value: 1`
+		- `00b: blink 2 - LED value: 0`
+		- `00b: blink 3 - LED value: 1`
+	- ## Try it yourself
+		- Change `blink_interval` in the file to `0.2`, save the file and run again. Blink gets faster. Try `2.0` for slower.
+		- Swap `Pin("LED", Pin.OUT)` for `Pin(25, Pin.OUT)` and run again. Same LED, same blinking — `25` is just the pin number behind the name `"LED"`.
+- ## 00c Turn Off
+	- File: `experiments/00_test/00c_turn_off.py` — open this file in Codium and run it.
+	- Turns the onboard LED off, it stays off.
+	- Expected console output:
+		- `00c: starting`
+		- `00c: setting up onboard LED as output...`
+		- `00c: LED is ready, current value: 1`
+		- `00c: turning LED OFF...`
+		- `00c: LED value now: 0 (0 = off)`
+		- `00c: done, LED stays off`
+- ## Run order
+	- Run `00a` first (LED on), then `00b` (blink), then `00c` (off).
+	- Each file is self-contained. Run one file at a time from MicroPico.

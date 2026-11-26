@@ -1,1 +1,13 @@
--
+## Experiments
+	- [[Exp/00 Test]]
+	- [[Exp/01 External LED]]
+- ## Hardware reference
+	- [[Ref/Pico Pinout]]
+	- [[Ref/Pico Schemes]]
+	- [[Setup/Reset Pico to Stock]]
+- ## Testing and calculation
+	- [[Lab/Testing LEDs]]
+	- [[Lab/Testing Resistors]]
+	- [[Lab/Resistor Calculation]]
+- ## Tooling
+	- [[Setup/MicroPico]]

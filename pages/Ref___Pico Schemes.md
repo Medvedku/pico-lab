@@ -2,7 +2,7 @@ tags:: #pico, #pinout, #hardware
 
 - ## Schemes
 	- Official pinout diagrams from Raspberry Pi. Local copies in `assets/schemes/`, not in git.
-	- Text pinout and tables: [[Pico Pinout]].
+	- Text pinout and tables: [[Ref/Pico Pinout]].
 - ## Download
 	- All: `python3 tools/download.py pico-pinout pico2-pinout picow-pinout pico2w-pinout`
 	- One: `python3 tools/download.py pico-pinout`
@@ -11,7 +11,7 @@ tags:: #pico, #pinout, #hardware
 	- Source: [pico-pinout.svg](https://www.raspberrypi.com/documentation/microcontrollers/images/pico-pinout.svg)
 	- Local: `assets/schemes/pico-pinout.svg`
 	- Command: `python3 tools/download.py pico-pinout`
-	- ![Pico pinout](../assets/schemes/pico-pinout.svg)
+	- ![Pico pinout](../assets/schemes/pico-pinout.svg){:height 498, :width 759}
 - ## Pico 2
 	- Source: [pico-2-r4-pinout.svg](https://www.raspberrypi.com/documentation/microcontrollers/images/pico-2-r4-pinout.svg)
 	- Local: `assets/schemes/pico-2-r4-pinout.svg`

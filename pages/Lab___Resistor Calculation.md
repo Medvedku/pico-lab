@@ -1,0 +1,26 @@
+tags:: #pico, #electronics, #resistor, #led, #calculation
+
+- ## Why an LED needs a current-limiting resistor
+  - An LED is not a simple resistive load – once its forward voltage ($V_f$) is exceeded, its internal resistance drops sharply. Without current limiting, it would draw excessive current, burn itself out, or damage a Raspberry Pi Pico GPIO pin (max. ~$12\ \text{mA}$ per pin, max. ~$50\ \text{mA}$ across all GPIOs combined).
+  - A series current-limiting resistor absorbs the remaining voltage ($V_{in} - V_f$) and sets a safe current through the circuit.
+- ## Basic formula (Ohm's law)
+  - $$R = \frac{V_{in} - V_f}{I_{LED}}$$
+    - $V_{in}$ – supply voltage (for a Pico GPIO pin this is $3.3\ \text{V}$, for the `VBUS` pin $5.0\ \text{V}$).
+    - $V_f$ – LED forward voltage (*Forward Voltage*, measured in [[Lab/Testing LEDs]]).
+    - $I_{LED}$ – desired current through the LED in amperes (for standard 5 mm kit LEDs ideally $5$–$10\ \text{mA}$, i.e., $0.005$–$0.010\ \text{A}$, to avoid unnecessarily stressing the Pico GPIO pin).
+  - **Selecting from the E12 / E24 series:** Always pick the next **higher** standard resistor value (higher resistance = slightly lower current = safer for both the LED and the Pico).
+- ## Concrete examples for Raspberry Pi Pico ($V_{in} = 3.3\ \text{V}$)
+  - **1. Red LED** ($V_f = 1.824\ \text{V}$, **target current** $10\ \text{mA}$):
+    - $$R = \frac{3.3 - 1.824}{0.010} = \frac{1.476}{0.010} = 147.6\ \Omega \rightarrow \text{use } \mathbf{150\ \Omega}$$
+    - Actual current with a $150\ \Omega$ resistor (measured at $149.8\ \Omega$ in [[Lab/Testing Resistors]]): $I = \frac{1.476}{149.8} \approx \mathbf{9.85\ \text{mA}}$.
+  - **2. Blue LED** ($V_f = 2.563\ \text{V}$, target current $5\ \text{mA}$):
+    - $$R = \frac{3.3 - 2.563}{0.005} = \frac{0.737}{0.005} = 147.4\ \Omega \rightarrow \text{use } \mathbf{150\ \Omega}\text{ (or } \mathbf{270\ \Omega}\text{ for softer brightness)}$$
+    - Actual current with a $270\ \Omega$ resistor (measured at $271.6\ \Omega$): $I = \frac{0.737}{271.6} \approx \mathbf{2.71\ \text{mA}}$ (the blue LED has high efficiency and shines brightly even at $2$–$3\ \text{mA}$).
+- ## Resistor power rating check
+  - Standard through-hole resistors in the kit are rated for $0.25\ \text{W}$ ($250\ \text{mW}$).
+  - $$P = (V_{in} - V_f) \cdot I_{LED}$$
+  - For the red LED at $10\ \text{mA}$, this is only $1.476\ \text{V} \cdot 0.010\ \text{A} = \mathbf{0.0148\ \text{W}\ (14.8\ \text{mW})}$, which is well below the $250\ \text{mW}$ limit.
+- ## Related tools and notes
+  - Diode testing: [[Lab/Testing LEDs]]
+  - Resistor testing: [[Lab/Testing Resistors]]
+  - Practical breadboard wiring: [[Exp/01 External LED]]

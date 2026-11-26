@@ -15,7 +15,7 @@
  ;; Exclude directories/files.
  ;; Example usage:
  ;; :hidden ["/archived" "/test.md" "../assets/archived"]
- :hidden []
+ :hidden ["experiments" "utils" "tools" "README.md"]
 
  ;; Define the default journal page template.
  ;; Enter the template name between the quotes.
@@ -63,7 +63,7 @@
 
  ;; Enable journals.
  ;; Default value: true
- ;; :feature/enable-journals? true
+ :feature/enable-journals? false
 
  ;; Enable flashcards.
  ;; Default value: true
@@ -133,6 +133,7 @@
  ;; :default-home {:page "Jun 3rd, 2021"}
  ;; 3. Set "home" as the home page and display multiple pages in the right sidebar:
  ;; :default-home {:page "home", :sidebar ["Page A" "Page B"]}
+ :default-home {:page "contents"}
 
  ;; Set the default location for storing notes.
  ;; Default value: "pages"
@@ -418,4 +419,10 @@
  ;;   - :triple-lowbar (default)
  ;;      ;use triple underscore `___` for slash `/` in page title
  ;;      ;use Percent-encoding for other invalid characters
- :file/name-format :triple-lowbar}
+ :file/name-format :triple-lowbar
+ :graph/settings {:journal? false
+ :builtin-pages? false
+ :orphan-pages? true
+ :excluded-pages? true}
+ :graph/forcesettings {:link-dist 80
+ :charge-strength -300}}

@@ -1,0 +1,25 @@
+tags:: #pico, #experiment, #microPython, #electronics
+
+- ## Purpose
+	- Blink an external LED on `GP15`. Learn wiring, multimeter measuring, and resistor choice.
+	- File: `experiments/01_external_led/01a_external_led.py` — code lives there, this page does not copy it.
+	- Wiring order: `GP15` -> resistor -> LED anode (+) -> LED cathode (-) -> `GND`. Never connect LED without a resistor.
+- ## Parts
+	- Pico / Pico 2, USB cable, breadboard or wires
+	- LED (any color), resistor (start with 220 Ohm)
+	- Multimeter with DC volts, resistance, and diode/continuity mode
+- ## Measure your parts first
+	- LED `Vf` and polarity: [[Lab/Testing LEDs]]. Resistor value: [[Lab/Testing Resistors]].
+	- Do that before wiring. You need the measured `Vf` for the calculation below.
+- ## Choose your resistor
+	- Formula, worked examples, and rules: [[Lab/Resistor Calculation]].
+	- Use your measured `Vf` there. Pick the next standard size above the calculated value.
+- ## Safety
+	- Always resistor in series with LED. No resistor = broken LED or broken pin.
+	- $3.3\ \text{V}$ logic only. Never apply $5\ \text{V}$ to a GPIO.
+	- If LED does not light: check polarity (long leg first), check resistor, check `GP15` wiring, check `GND` common.
+- ## Try it yourself
+	- Measure your LED `Vf` with diode mode. Write it down.
+	- Calculate R for $5\ \text{mA}$ and $10\ \text{mA}$ using your measured `Vf`. Compare with the resistor you used.
+	- Swap resistor for a bigger one. LED gets dimmer. Swap for smaller one (not below calculated). LED gets brighter.
+	- Change `blink_interval` in `01a_external_led.py` and run again.
