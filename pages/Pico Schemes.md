@@ -1,0 +1,29 @@
+tags:: #pico, #pinout, #hardware
+
+- ## Schemes
+	- Official pinout diagrams from Raspberry Pi. Local copies in `assets/schemes/`, not in git.
+	- Text pinout and tables: [[Pico Pinout]].
+- ## Download
+	- All: `python3 tools/download.py pico-pinout pico2-pinout picow-pinout pico2w-pinout`
+	- One: `python3 tools/download.py pico-pinout`
+	- Re-download: add `--force`
+- ## Pico
+	- Source: [pico-pinout.svg](https://www.raspberrypi.com/documentation/microcontrollers/images/pico-pinout.svg)
+	- Local: `assets/schemes/pico-pinout.svg`
+	- Command: `python3 tools/download.py pico-pinout`
+	- ![Pico pinout](../assets/schemes/pico-pinout.svg)
+- ## Pico 2
+	- Source: [pico-2-r4-pinout.svg](https://www.raspberrypi.com/documentation/microcontrollers/images/pico-2-r4-pinout.svg)
+	- Local: `assets/schemes/pico-2-r4-pinout.svg`
+	- Command: `python3 tools/download.py pico2-pinout`
+	- ![Pico 2 pinout](../assets/schemes/pico-2-r4-pinout.svg)
+- ## Pico W
+	- Source: [picow-pinout.svg](https://www.raspberrypi.com/documentation/microcontrollers/images/picow-pinout.svg)
+	- Local: `assets/schemes/picow-pinout.svg`
+	- Command: `python3 tools/download.py picow-pinout`
+	- ![Pico W pinout](../assets/schemes/picow-pinout.svg)
+- ## Pico 2 W
+	- Source: [pico2w-pinout.svg](https://www.raspberrypi.com/documentation/microcontrollers/images/pico2w-pinout.svg)
+	- Local: `assets/schemes/pico2w-pinout.svg`
+	- Command: `python3 tools/download.py pico2w-pinout`
+	- ![Pico 2 W pinout](../assets/schemes/pico2w-pinout.svg)

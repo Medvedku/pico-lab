@@ -1,0 +1,13 @@
+# Logseq backups & trash
+logseq/bak/
+logseq/.recycle/
+
+# Firmware binaries and schemes (download via tools/download.py)
+*.uf2
+assets/schemes/*.svg
+
+# Local tooling / stubs / OS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
