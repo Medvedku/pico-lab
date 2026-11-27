@@ -7,7 +7,6 @@ import time
 print("01b: starting")
 print("01b: setting up onboard LED as output...")
 
-# "LED" works across Pico, Pico 2, Pico W, and Pico 2 W
 led = Pin(15, Pin.OUT) # Note: You can use simple integer 25 to reference on board LED
 
 print("01b: GP15 is ready, current value:", led.value())
@@ -18,8 +17,14 @@ print(f"01b: blinking every {blink_interval} second(s), press Ctrl+C to stop..."
 
 
 count = 0
-while True:
-    count += 1
-    led.toggle()
-    print("00b: blink", count, "- LED value:", led.value())
-    time.sleep(blink_interval)
+try:
+    while True:
+        count += 1
+        led.toggle()
+        print("00b: blink", count, "- LED value:", led.value())
+        time.sleep(blink_interval)
+except KeyboardInterrupt:
+    print("01b: stopped by user")
+finally:
+    led.off()
+    print("01b: GP15 turned off")

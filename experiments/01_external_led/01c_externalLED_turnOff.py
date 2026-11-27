@@ -6,7 +6,7 @@ import time
 print("01c: starting")
 print("01c: setting up GP15 as output...")
 
-# "LED" works across Pico, Pico 2, Pico W, and Pico 2 W
+
 led = Pin(15, Pin.OUT)
 
 print("01c: GP15 is ready, current value:", led.value())

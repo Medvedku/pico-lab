@@ -1,0 +1,4 @@
+html[data-theme="dark"] .asset-container img[src*="assets/schemes/experiments/"][src$=".svg"],
+html[data-theme="dark"] img[src*="assets/schemes/experiments/"][src$=".svg"] {
+  filter: invert(0.92) hue-rotate(180deg);
+}

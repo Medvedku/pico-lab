@@ -4,7 +4,8 @@ logseq/.recycle/
 
 # Firmware binaries and schemes (download via tools/download.py)
 *.uf2
-assets/schemes/*.svg
+/assets/schemes/*.svg
+!assets/schemes/experiments/**/*.svg
 
 # Local tooling / stubs / OS
 .venv/

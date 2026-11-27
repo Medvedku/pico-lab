@@ -4,7 +4,7 @@ tags:: #pico, #experiment, #microPython
 	- Simplest possible code. Shows how to use the MicroPico extension: open file, run it, watch console (REPL) output.
 	- No wiring needed. Uses the onboard LED.
 	- Note: `Pin("LED", ...)` and `Pin(25, ...)` are the same thing. `"LED"` works across Pico, Pico 2, Pico W, and Pico 2 W.
-	- Code lives only in the `.py` files below. This page does not copy it, so it cannot go out of sync.
+	- Code lives only in the `.py` files below.
 - ## 00a Turn On
 	- File: `experiments/00_test/00a_turn_on.py` — open this file in Codium and run it.
 	- Turns the onboard LED on, it stays on.
