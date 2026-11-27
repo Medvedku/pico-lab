@@ -1,6 +1,7 @@
 ## Experiments
 	- [[Exp/00 Test]]
 	- [[Exp/01 External LED]]
+	- [[Exp/02 Logic Gates]]
 - ## Hardware reference
 	- [[Ref/Pico Pinout]]
 	- [[Ref/Pico Schemes]]
